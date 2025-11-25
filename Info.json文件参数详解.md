@@ -33,7 +33,7 @@
 
    >`name`是玩家昵称，示例中玩家昵称为`Example_name`
 
-   >`Online_UUID`是玩家在服务器online-mode=true（开启正版验证）时的UUID，`Offline_UUID`是玩家在服务器online-mode=false（关闭正版验证）时的UUID
+   >`Online_UUID`是玩家在服务器`online-mode=true`（开启正版验证）时的UUID，`Offline_UUID`是玩家在服务器`online-mode=false`（关闭正版验证）时的UUID
    > > **注意:**
    > > * **必须是同一服务器，并且玩家在同一客户机上操作，否则离线UUID有可能不同**
    > > * **如果玩家没有正版MC账号，可以人工编写一个`Online_UUID`填充在上面，如果存在多个没有正版MC账号的玩家，需要编写不同的`Online_UUID`。否则程序会故障**
