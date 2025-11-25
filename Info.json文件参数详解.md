@@ -20,8 +20,6 @@
 
 * `root_dir`是服务器的根目录，上述示例中服务器文件位于目录`D:/MCServer`内
 
-   > **需要将目录参数改为实际服务器的目录**
-
 * `changeUUID_folder_name`是需要修改玩家UUID的目录清单，其中
 
    > `name`是需要填写要改的文件所在的文件夹名和其在服务器目录中的位置，示例中需要修改文件名的文件位于服务器中`world/advancements`内，完整地址是`D:/MCServer/world/advancements`
