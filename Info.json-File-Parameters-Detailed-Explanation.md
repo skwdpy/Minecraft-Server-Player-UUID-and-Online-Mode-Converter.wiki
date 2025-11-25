@@ -25,7 +25,7 @@ A basic `Info.json` contains the following parameters:
 
    > `name` specifies the folder name and its location within the server directory for the files whose names need to be changed. In the example, the files to be renamed are located in `world/advancements` within the server. The full path is `D:/MCServer/world/advancements`.
 
-   **Special Note: The file path must use forward slashes "/" instead of "\\", otherwise the program cannot recognize it!**
+   **Special Note: The file path must use forward slashes "/" instead of backslashes "\\", otherwise the program cannot recognize it!**
 
    > `change_content` indicates whether the contents of these files to be renamed also contain player UUID-related strings that need modification. If set to `true`, the program will additionally read the file data to find information related to the player UUID and modify it according to the information listed under `player`.
 
