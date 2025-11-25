@@ -34,7 +34,7 @@ A basic `Info.json` contains the following parameters:
 
    >`name` is the player's nickname. In the example, the player's nickname is `Example_name`.
 
-   >`Online_UUID` is the player's UUID when the server has online-mode=true (authentication enabled). `Offline_UUID is` the player's UUID when the server has online-mode=false (authentication disabled).
+   >`Online_UUID` is the player's UUID when the server has `online-mode=true` (authentication enabled). `Offline_UUID is` the player's UUID when the server has `online-mode=false` (authentication disabled).
    > > **Note:**
    > > * **This must be for the same server and the player must be operating from the same client machine; otherwise, the offline UUID might differ.**
    > > * **If the player does not have a Minecraft account, you can manually create an Online_UUID and fill it in above. If there are multiple players without Minecraft accounts, different `Online_UUID`s must be created for each. Otherwise, the program will malfunction.**
