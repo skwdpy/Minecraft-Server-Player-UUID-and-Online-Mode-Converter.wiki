@@ -32,7 +32,7 @@ A basic `Info.json` contains the following parameters:
 
 * `player` contains player information. Here:
 
-   >`name` is the player's nickname. In the example, the player's nickname is Example_name.
+   >`name` is the player's nickname. In the example, the player's nickname is `Example_name`.
 
    >`Online_UUID` is the player's UUID when the server has online-mode=true (authentication enabled). `Offline_UUID is` the player's UUID when the server has online-mode=false (authentication disabled).
    > > **Note:**
